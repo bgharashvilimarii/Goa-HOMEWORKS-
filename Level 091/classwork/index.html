@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="maindiv">
+
+
+        <div class="my">
+            <h3>Your scores</h3>
+            <div class="score">
+                <div class="wins">
+                    <p>Wins</p>
+                    <p id="mywin">0</p>
+                </div>
+                <div class="lose">
+                    <p>Lose</p>
+                    <p id="mylose">0</p>
+                </div>
+                <div class="draw">
+                    <p>Draw</p>
+                    <p id="mydraw">0</p>
+                </div>
+            </div>
+        </div>
+        <h1>Rock-Paper-Scissers</h1>
+
+
+        <div class="pc">
+            <h3>PC scores</h3>
+            <div class="score">
+                <div class="wins1">
+                    <p>Wins</p>
+                    <p id="pcwin">0</p>
+                </div>
+                <div class="lose1">
+                    <p>Lose</p>
+                    <p class="pclose">0</p>
+                </div>
+                <div class="draw1">
+                    <p>Draw</p>
+                    <p id="pcdraw">0</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="game"></div>
+    <div class="images">
+        <img src="image.png" alt="" width="200px" class="paper" onclick="fun('paper')">
+        <img src="image1.png" alt="" width="220px" class="rock" onclick="fun('rock')">
+        <img src="image2.png" alt="" width="220px" class="Scissers" onclick="fun('scissers')">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

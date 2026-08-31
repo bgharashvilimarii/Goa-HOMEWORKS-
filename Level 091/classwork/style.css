@@ -1,0 +1,31 @@
+.maindiv {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.wins,.lose,.draw,.wins1 ,.lose1,.draw1{
+    display: flex;
+    gap: 10px;
+}
+
+.score {
+    display: flex;
+    gap: 10px;
+}
+
+.game {
+    height: 450px;
+    width: 100%;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.images img {
+    cursor: pointer;
+}
