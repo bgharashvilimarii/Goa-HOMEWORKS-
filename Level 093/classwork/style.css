@@ -1,0 +1,63 @@
+.row1 , .row2 , .row3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+#products {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+.row1 div , .row2 div, .row3 div {
+    border: 1px solid grey;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 20px;
+    height: 540px;
+    
+
+}
+
+.row1 div img , .row2 div img , .row3 div img{
+    margin-bottom: 0;
+}
+
+.row1 div h1 , .row2 div h1, .row3 div h1 {
+    margin-top: 0;
+}
+
+.row1 div button, .row2 div button , .row3 div button{
+    width: 220px;
+    height: 35px;
+}
+
+.add {
+    width: 400px;
+    height: 100px;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.add input[type = text] {
+    height: 35px;
+    width: 220px;
+    padding-left: 10px;
+}
+
+.add button {
+    width: 200px;
+    height: 25px;
+}
