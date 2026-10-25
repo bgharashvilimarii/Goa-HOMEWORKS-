@@ -1,0 +1,144 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #070916;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.title h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.title p {
+    color: #808FAB;
+    text-align: center;
+    margin-top: 0;
+}
+
+form {
+    background-color: #080A14;
+    height: 50px;
+    width: 430px;
+    border-radius: 22px;
+    border: 1px solid #1D2333;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+form input {
+    caret-color: white;
+    background-color: transparent;
+    color: white;
+    border: none;
+    outline: none;
+
+}
+
+
+input:focus {
+    outline: none;
+    border: none;
+    background-color: #080A14;
+    color: white;
+}
+
+
+form button {
+    height: 30px;
+    width: 100px;
+    border-radius: 22px;
+    border: none;
+    color: white;
+    background-color: #636FFE;
+    box-shadow: 0 0 8px #636FFE;
+    cursor: pointer;
+}
+
+#main {
+    width: 450px;
+    height: 300px;
+    border-radius: 22px;
+    border: 1px solid #1D2333;
+    background-color: #080A14;
+    margin-top: 30px;
+    padding: 20px;
+
+}
+
+hr {
+    width: 100%;
+    border: 0.5px solid #262940;
+}
+
+#cityh1 {
+    color: white;
+    margin-left: 15px;
+}
+
+#wather {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#wather h1 {
+    color: white;
+    
+}
+
+#wather img {
+    width: 100px;
+}
+#humtext {
+    margin-left: 10px;
+}
+
+#hum {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    height: 70px;
+
+}
+#wind {
+    color: white;
+}
+#humtext h2,#wind h2 {
+    color: white;
+    margin-bottom: 0;
+}
+
+#humtext h3 , #wind h3 {
+    color: rgb(192, 191, 191);
+    margin-top: 0;
+}
+
+#errmassige {
+    color: red;
+    margin-left: 10px;
+}
+
+#wd {
+    display: flex;
+    flex-direction: column;
+
+
+    color: white;
+}
+
+#wd p {
+    margin-top: 0;
+}
+
+#wd h1 {
+    margin-bottom: 5px;
+}
