@@ -1,0 +1,16 @@
+#moviesdiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap:  20px;
+
+}
+
+#div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#div button {
+    width: 120px;
+}
